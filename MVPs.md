@@ -1,4 +1,4 @@
-# MVPs
+# MVPS
 
 * Users will inout commands with WASD to match the RNG arrow keys falling down 
 * HP bar to be subtracted from if you miss some inputs 
